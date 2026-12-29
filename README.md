@@ -1,7 +1,6 @@
 ## Hi, I'm Rafael Takahashi 👋
 
-Full-stack developer working with **TypeScript, Node.js (NestJS) and React**, plus PostgreSQL, Redis and Docker.
-I like backends that stay correct under pressure: concurrency, caching, auth and tests that prove it.
+Full-stack developer working with **TypeScript, Node.js (NestJS), React, PostgreSQL, Redis and Docker**.
 
 ### 🚀 Projects
 - [**seatlock**](https://github.com/rafael-takahashi/seatlock) – Event-ticketing API in NestJS + Postgres that never sells the same seat twice: 50 parallel requests for the last seat, exactly 1 wins. Idempotent orders, BullMQ worker, JWT with rotating refresh tokens.
